@@ -12,8 +12,6 @@
 | 项目 | 业务方向 | 当前进展与成果 |
 | --- | --- | --- |
 | [自住猫](projects.md#自住猫--网约房-pms-平台) | 网约房 / 民宿 PMS | 已入驻211家酒店；相关系统对接与重构规划中 |
-| [星辰方洲](projects.md#星辰方洲--家庭水培设备) | 家庭水培设备销售 | 负责C端市场推广；目标月销500台、年度GMV545万元 |
-| [家庭水培小程序](projects.md#家庭水培微信小程序) | 内容、社区、商城 | 已有五个Tab的产品方案，具体开发进度待确认 |
 | [AI 跟班](projects/ai-study-companion.md) | AI个性化学习陪练 | 已有体验版及真实用户；提供每周测验、错题整理和AI引导式辅导 |
 | [AppPriceDB](https://apppricedb.com) | Shopify 应用价格数据库（英文站） | 已上线 78 个页面、23 个应用、57 条计费规则；Klaviyo 全部 49 档、Tidio 配额表、Yotpo/Recharge/Smile 等按体量算账页；提供免费 JSON 接口、可嵌入价格组件与统计数据页，每个数字标注核对日期并公开纠错记录 |
 | [AI Skills](projects/skillhub.md) | AI工具策划与发布 | 自主策划并借助AI完成26项Skill，已全部在WorkBuddy上架并获得下载，持续更新与优化 |
